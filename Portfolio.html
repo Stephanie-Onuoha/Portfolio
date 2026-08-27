@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stephanie Onuoha — Business, Delivery &amp; Transformation Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14191c;
+    --paper:#f5f6f3;
+    --card:#ffffff;
+    --teal:#2563eb;
+    --teal-dim:#e8f0fe;
+    --amber:#c97a2e;
+    --amber-dim:#f7ead9;
+    --slate:#5b6670;
+    --line:#dde1de;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.55;}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;margin:0 0 .4em;letter-spacing:-0.01em;}
+  a{color:inherit;}
+  .wrap{max-width:940px;margin:0 auto;padding:0 28px;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.04em;padding:3px 9px;border-radius:3px;display:inline-block;white-space:nowrap;}
+  .tag.verified{background:var(--teal-dim);color:var(--teal);}
+  .tag.progress{background:var(--amber-dim);color:var(--amber);}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(245,246,243,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;}
+  .nav-name{font-family:'Fraunces',serif;font-size:17px;font-weight:600;}
+  nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0;}
+  nav a{text-decoration:none;font-size:14px;color:var(--slate);}
+  nav a:hover{color:var(--ink);}
+
+  header.hero{padding:90px 0 70px;border-bottom:1px solid var(--line);}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;color:var(--teal);text-transform:uppercase;margin-bottom:18px;}
+  header.hero h1{font-size:clamp(34px,5vw,52px);max-width:14ch;}
+  header.hero h1 em{font-style:italic;color:var(--teal);}
+  header.hero p.lede{font-size:18px;color:var(--slate);max-width:58ch;margin-top:14px;}
+  .hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--slate);}
+  .hero-meta span{display:flex;align-items:center;gap:7px;}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--teal);}
+
+  section{padding:64px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .roman{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;color:var(--slate);text-transform:uppercase;margin-bottom:8px;}
+  .section-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:34px;flex-wrap:wrap;gap:10px;}
+  .section-head h2{font-size:26px;}
+  .section-head .count{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--slate);}
+
+  .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;}
+  .about-grid p{color:var(--slate);font-size:15.5px;}
+  .credentials{list-style:none;margin:0;padding:0;font-size:14px;}
+  .credentials li{padding:10px 0;border-top:1px solid var(--line);color:var(--slate);}
+  .credentials li:first-child{border-top:none;}
+  .credentials b{color:var(--ink);font-weight:600;display:block;font-size:14px;}
+
+  .case{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px 30px;margin-bottom:20px;}
+  .case-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:10px;flex-wrap:wrap;}
+  .case-top h3{font-size:19px;}
+  .case-meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--slate);margin-bottom:16px;}
+  .case ul{margin:14px 0 0;padding-left:20px;color:var(--slate);font-size:14.5px;}
+  .case li{margin-bottom:8px;}
+  .case .impact{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink);}
+  .case .impact b{color:var(--teal);}
+  .case .note{margin-top:16px;padding:12px 14px;background:var(--paper);border-radius:6px;font-size:13px;color:var(--slate);font-style:italic;}
+
+  table.opp{width:100%;border-collapse:collapse;margin:16px 0;font-size:13.5px;}
+  table.opp th{text-align:left;font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--slate);padding:8px 10px;border-bottom:1px solid var(--line);}
+  table.opp td{padding:10px 10px;border-bottom:1px solid var(--line);color:var(--ink);vertical-align:top;}
+  table.opp td.val{color:var(--teal);font-weight:600;white-space:nowrap;}
+
+  .triad{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:16px;}
+  .triad div{padding:16px 18px;border-right:1px solid var(--line);}
+  .triad div:last-child{border-right:none;}
+  .triad h5{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin:0 0 6px;}
+  .triad p{margin:0;font-size:13.5px;color:var(--slate);}
+
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;}
+  .skill-group{padding:22px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card);}
+  .skill-group:nth-child(4n){border-right:none;}
+  .skill-group h4{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--teal);margin:0 0 10px;}
+  .skill-group p{margin:0;font-size:14px;color:var(--slate);}
+
+  .contact-box{background:var(--ink);color:var(--paper);border-radius:10px;padding:44px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;}
+  .contact-box h2{color:var(--paper);font-size:24px;}
+  .contact-box p{color:#a9b0aa;margin:6px 0 0;font-size:14.5px;}
+  .contact-links{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn{background:var(--teal);color:#fff;text-decoration:none;padding:12px 22px;border-radius:6px;font-size:14px;font-weight:600;white-space:nowrap;}
+  .btn:hover{background:#175650;}
+  .btn.ghost{background:transparent;border:1px solid #3a423f;color:var(--paper);}
+  footer{padding:30px 0;text-align:center;font-size:12.5px;color:var(--slate);font-family:'IBM Plex Mono',monospace;}
+
+  @media (max-width:700px){
+    .about-grid{grid-template-columns:1fr;}
+    .skill-group{border-right:none !important;}
+    .triad{grid-template-columns:1fr;}
+    .triad div{border-right:none !important;border-bottom:1px solid var(--line);}
+    table.opp{font-size:12px;}
+    nav ul li:nth-child(4){display:none;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="nav-name">Stephanie Onuoha</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#delivery">Delivery &amp; Transformation</a></li>
+      <li><a href="#qa">QA / UAT</a></li>
+      <li><a href="#ai">AI Governance</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Business, Delivery &amp; Transformation Analyst · QA/UAT Tester · United Kingdom</div>
+    <h1>Requirements you can trust. <em>Delivery you can stand behind.</em></h1>
+    <p class="lede">I work at the point where business needs get translated into working software, and where working software gets checked against what it was actually supposed to do. This site tracks that work as it happens, case by case.</p>
+    <div class="hero-meta">
+      <span><span class="dot"></span>MSc AI &amp; Data Science, University of Hull</span>
+      <span><span class="dot"></span>BEng Computer Engineering</span>
+      <span><span class="dot"></span>CPRE Foundation (IREB) — in progress</span>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="roman">I · Who I am</div>
+      <h2>About</h2>
+      <p>I'm a Business, Delivery &amp; Transformation Analyst and QA/UAT Tester currently working across a live digital transformation programme at 3MG Consulting and a consumer marketplace app at KB Matrix. Before moving into tech, I worked in support work at Wilf Ward Family Trust, experience that shaped how I think about the people on the other end of a requirement or a bug report.</p>
+      <p>I'm also building an AI governance and reliability audit practice on the side, evaluating AI systems against frameworks like the OWASP LLM Top 10 and NIST AI RMF, grounded in original federated learning research from my MSc dissertation. It's early and self-directed, and this site is where I'm building it in public rather than waiting until it's finished.</p>
+    </div>
+    <ul class="credentials">
+      <li><b>Education</b>MSc AI &amp; Data Science — University of Hull<br>BEng Computer Engineering</li>
+      <li><b>Certification</b>CPRE Foundation (IREB) — in progress</li>
+      <li><b>Current roles</b>Business, Delivery &amp; Transformation Analyst / UAT Tester — 3MG Consulting<br>QA / UAT Tester — KB Matrix</li>
+    </ul>
+  </div>
+</section>
+
+<section id="delivery">
+  <div class="wrap">
+    <div class="roman">II · Delivery &amp; transformation work</div>
+    <div class="section-head">
+      <h2>Business, Delivery &amp; Transformation</h2>
+      <span class="count">2 case studies</span>
+    </div>
+
+    <div class="case">
+      <div class="case-top">
+        <h3>3MG Consulting — Digital Transformation Programme</h3>
+        <span class="tag verified">VERIFIED · LIVE PROGRAMME</span>
+      </div>
+      <div class="case-meta">Business, Delivery &amp; Transformation Analyst / UAT Tester</div>
+      <p style="color:var(--slate);font-size:14.5px;">Elicited, documented, and validated business requirements across a live digital transformation programme, producing BPMN 2.0 process maps and functional specifications.</p>
+      <ul>
+        <li>Facilitated workshops with 8 stakeholders, three times weekly, translating business needs into clear, actionable requirements.</li>
+        <li>Designed and executed 10 manual test cases against real-world and edge-case scenarios; achieved 100% accuracy against specification, zero defects to production.</li>
+        <li>Evaluated and documented failure modes each sprint to support evidence-based release readiness decisions.</li>
+      </ul>
+      <div class="impact"><b>Why it matters:</b> Closes the loop between what stakeholders ask for and what actually gets shipped, requirements go in one end, validated, defect-free delivery comes out the other.</div>
+    </div>
+
+    <div class="case">
+      <div class="case-top">
+        <h3>CareForward Group — AI Automation Business Case</h3>
+        <span class="tag verified">VERIFIED · SELF-DIRECTED PORTFOLIO</span>
+      </div>
+      <div class="case-meta">AI Enablement Portfolio · June 2026</div>
+      <p style="color:var(--slate);font-size:14.5px;">A full Business Analyst delivery cycle run independently, without a brief or assigned scope: discovery, current-state process mapping, opportunity identification, business case production, BPMN process design, RACI governance, benefits realisation, change management, governance documentation, and AI agent design, applied to a fictional social care organisation using real operational knowledge from the care sector.</p>
+
+      <p style="color:var(--ink);font-size:14px;font-weight:600;margin-top:18px;margin-bottom:4px;">The problem</p>
+      <p style="color:var(--slate);font-size:14px;">Support workers in residential care homes lose an estimated 40–72 hours per week across a three-shift team to manual administrative logging, 5–15 minutes of every hour spent on devices instead of care. Medication records carry the highest error risk, and early health deterioration is often caught only through informal verbal observation, lost between shifts.</p>
+
+      <p style="color:var(--ink);font-size:14px;font-weight:600;margin-top:18px;margin-bottom:4px;">Four opportunities identified and quantified</p>
+      <table class="opp">
+        <tr><th>Priority</th><th>Opportunity</th><th>Annual value</th></tr>
+        <tr><td>1</td><td>Voice-to-text care logging</td><td class="val">£18,720–£46,800 / home</td></tr>
+        <tr><td>1</td><td>Medication error prevention</td><td class="val">ROI &gt; 10:1</td></tr>
+        <tr><td>2</td><td>Early health deterioration detection</td><td class="val">£60K–£90K in avoided admissions</td></tr>
+        <tr><td>2</td><td>AI-assisted handover summaries</td><td class="val">£6,240–£15,600 / home</td></tr>
+      </table>
+      <p style="color:var(--ink);font-size:13.5px;"><b>Combined annual value: £100,000–£160,000 per home.</b></p>
+
+      <p style="color:var(--ink);font-size:14px;font-weight:600;margin-top:18px;margin-bottom:4px;">Grounded in original research, not assumption</p>
+      <p style="color:var(--slate);font-size:14px;">Every recommendation traces back to my MSc dissertation on federated learning for threat detection, the same anomaly-detection mechanism (train on normal, flag high reconstruction error) transfers from network intrusion detection to care log and health-baseline anomaly detection. Dissertation results: 0.95 accuracy, 0.95 F1-score, 0.99 AUC, and 0.9934 SHAP stability under bootstrapped perturbation, with performance held under 30% feature corruption.</p>
+
+      <p style="color:var(--ink);font-size:14px;font-weight:600;margin-top:18px;margin-bottom:4px;">Governance built in, not bolted on</p>
+      <ul>
+        <li>Full <b>AI Governance Pack</b>: Acceptable Use Policy, six-risk Risk Register with likelihood/impact/mitigation/owner, and a CQC-auditable AI Decision Log template.</li>
+        <li>Federated architecture throughout, individual health data never leaves the care home server, satisfying UK GDPR special-category handling.</li>
+        <li>Human sign-off mandatory before any AI output is used; SHAP-explained audit trail for every flagged decision.</li>
+        <li><b>Benefits Realisation Framework</b> defining baseline, target, measurement method and named owner for every opportunity.</li>
+        <li><b>Change &amp; Adoption Pack</b>: plain-English colleague communications, a shift-floor prompt guide, and a four-week Early Adopter champion framework.</li>
+      </ul>
+
+      <div class="impact"><b>Why it matters:</b> Shows the full BA lifecycle run end-to-end without anyone assigning it, opportunity identification, quantification, governance, and the change management to actually land it with frontline staff, backed by original technical research rather than templated recommendations.</div>
+      <div class="note">CareForward Group is a fictional organisation built for this portfolio; the operational context is drawn from real care-sector experience and all AI performance metrics are cited from original MSc research.</div>
+    </div>
+  </div>
+</section>
+
+<section id="qa">
+  <div class="wrap">
+    <div class="roman">III · QA &amp; testing work</div>
+    <div class="section-head">
+      <h2>QA / UAT Testing</h2>
+      <span class="count">1 case study</span>
+    </div>
+
+    <div class="case">
+      <div class="case-top">
+        <h3>KB Matrix — Stylist Booking App (iOS, Staging)</h3>
+        <span class="tag verified">VERIFIED · 3 DEFECTS LOGGED</span>
+      </div>
+      <div class="case-meta">QA / UAT Tester · App v2.0.0(92)</div>
+      <p style="color:var(--slate);font-size:14.5px;">KB Matrix connects clients with Afro and textured hair stylists across the UK and Europe. I test client and stylist-facing flows ahead of production release.</p>
+      <ul>
+        <li><b>Blocking defect:</b> Stylist email/password sign-up returned a "Bad Request" error, preventing new stylist onboarding entirely.</li>
+        <li><b>UX defect:</b> Saving a client profile preference didn't return the user to their profile, trapping them behind a non-dismissible confirmation popup.</li>
+        <li><b>Platform inconsistency:</b> Notifications settings skipped the native permission prompt and redirected straight to system settings, breaking standard iOS convention.</li>
+      </ul>
+      <div class="impact"><b>Why it matters:</b> Caught a launch-blocking defect on the supply side of a two-sided marketplace before it reached production, plus two UX issues that wouldn't show up as "broken" in a pass/fail test script.</div>
+    </div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <div class="roman">IV · Building in public</div>
+    <div class="section-head">
+      <h2>AI Governance &amp; Reliability Audit</h2>
+      <span class="count">in progress</span>
+    </div>
+
+    <div class="case">
+      <div class="case-top">
+        <h3>AI Reliability Audit — Service Framework</h3>
+        <span class="tag progress">IN PROGRESS</span>
+      </div>
+      <div class="case-meta">Targeting seed–Series B vertical AI SaaS founders &amp; cybersecurity vendors</div>
+      <p style="color:var(--slate);font-size:14.5px;">A service evaluating AI systems for hallucination, prompt injection, jailbreak, and policy failure risk, mapped to established frameworks rather than ad hoc checks.</p>
+      <div class="triad">
+        <div><h5>When</h5><p>You're shipping an AI feature and can't yet answer "what happens when it's wrong."</p></div>
+        <div><h5>What</h5><p>Evaluation against the OWASP LLM Top 10 and NIST AI RMF, with a defined pricing structure and 30-day rollout plan.</p></div>
+        <div><h5>Outcome</h5><p>A plain-language risk report and an ordered fix list.</p></div>
+      </div>
+      <ul>
+        <li>Exploring bug bounty and red-teaming routes (Mozilla 0din, Gray Swan Arena) as proof-of-skill before first paid client.</li>
+        <li>Underpinned by original federated learning research from my MSc dissertation on anomaly detection and SHAP explainability under adversarial conditions.</li>
+      </ul>
+      <div class="impact"><b>Next milestone:</b> first published self-audit of a public AI tool, applying the same framework, coming soon.</div>
+    </div>
+
+    <div class="case">
+      <div class="case-top">
+        <h3>Foundational research: Federated LogAE-XGBoost-SHAP for DoS Detection</h3>
+        <span class="tag verified">VERIFIED · MSC DISSERTATION</span>
+      </div>
+      <div class="case-meta">University of Hull, August 2025</div>
+      <p style="color:var(--slate);font-size:14.5px;">A federated learning pipeline for Zero Trust intrusion detection, comparing centralised and federated training on the UNSW-NB15 dataset, the empirical question underneath every audit I run: can a system stay accurate without centralising sensitive data.</p>
+      <ul>
+        <li>Federated model reached 0.95 accuracy, 0.95 F1-score, 0.99 AUC, matching centralised performance while keeping all training data on local clients.</li>
+        <li>SHAP explanations held 0.9934 Spearman rank stability under bootstrapped perturbation, and performance held under 30% feature corruption.</li>
+        <li>Includes an honest scoping note on what was cut from the original three-domain proposal, and why, plus a documented failed approach (hybrid feature selection collapsing to 0.14 accuracy) kept in the write-up because the failure was informative.</li>
+      </ul>
+      <div class="impact"><b>Why it matters:</b> This is the technical foundation the AI Reliability Audit framework is built on, not a separate credential, the same reconstruction-error and SHAP-stability logic used here is what powers the care-anomaly detection in the CareForward case study above.</div>
+    </div>
+
+    <div class="case">
+      <div class="case-top">
+        <h3>First Applied Case Study</h3>
+        <span class="tag progress">COMING SOON</span>
+      </div>
+      <p style="color:var(--slate);font-size:14.5px;margin-top:6px;">Reserved for the first applied audit, a real evaluation of a public AI system, written up with the same rigor as the case studies above. No placeholder claims here until there's a real one to show.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="roman">V · At a glance</div>
+    <div class="section-head">
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group"><h4>Requirements</h4><p>Elicitation, BPMN 2.0, functional specs, stakeholder facilitation, RACI design</p></div>
+      <div class="skill-group"><h4>Testing</h4><p>Functional, regression &amp; exploratory testing, UAT, cross-device/OS/browser compatibility</p></div>
+      <div class="skill-group"><h4>Delivery</h4><p>Business case production, benefits realisation, change management, Jira, defect reporting</p></div>
+      <div class="skill-group"><h4>AI Governance</h4><p>OWASP LLM Top 10, NIST AI RMF, federated learning, SHAP explainability, AUP &amp; risk register design</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="border-bottom:none;">
+  <div class="wrap">
+    <div class="roman">VI · Start a conversation</div>
+    <div class="contact-box">
+      <div>
+        <h2>Let's talk</h2>
+        <p>Open to Business Analyst, QA/UAT, and AI governance conversations.</p>
+      </div>
+      <div class="contact-links">
+        <a class="btn ghost" href="https://www.linkedin.com/in/stephanie-onuoha" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Stephanie-Onuoha" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:stephanie.onuoha.9@gmail.com">Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>updated august 2026 · built with claude</footer>
+
+</body>
+</html>
